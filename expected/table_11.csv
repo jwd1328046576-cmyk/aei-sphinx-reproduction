@@ -1,0 +1,5 @@
+Method,Rounds,Native metric,Native stop value,Common member CL,Cumulative adjustment,Extra calls
+Centralized,21,CL,0.980643,0.980617,0.024222,0
+Bilateral,131,CL,0.980061,0.980061,0.027271,0
+Hierarchical,18,Representative CL,0.981030,0.972984,0.018792,0
+FCM feedback (adapted),2,cr,0.977402,0.955949,0.000990,26

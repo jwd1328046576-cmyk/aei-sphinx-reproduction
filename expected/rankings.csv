@@ -1,0 +1,6 @@
+Method,SPX_A1 on 0-10,SPX_A2 on 0-10,Ranking
+Centralized,6.398495,7.257262,SPX_A2 > SPX_A1
+Bilateral,6.402354,7.242993,SPX_A2 > SPX_A1
+Hierarchical,6.394733,7.245352,SPX_A2 > SPX_A1
+FCM feedback (adapted),6.389062,7.236719,SPX_A2 > SPX_A1
+Independent assessor,6.250000,7.750000,SPX_A2 > SPX_A1

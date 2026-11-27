@@ -1,0 +1,8964 @@
+{
+  "criterion_order": [
+    "SC01",
+    "SC02",
+    "SC04",
+    "SC06",
+    "SC07",
+    "SC09",
+    "SC10",
+    "SC11"
+  ],
+  "alternative_order": [
+    "SPX_A1",
+    "SPX_A2"
+  ],
+  "rounds": [
+    {
+      "VE14": {
+        "self_confidence": 0.52,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.0,
+              3.0,
+              4.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              5.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.0,
+              6.0,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3.0,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.0,
+              4.0,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          }
+        ]
+      },
+      "VE17": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7.5,
+              8.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7.5,
+              8.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3.5,
+              4.0,
+              5.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7.5,
+              8.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7.5,
+              8.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          }
+        ]
+      },
+      "VE15": {
+        "self_confidence": 0.62,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.0,
+              3.0,
+              4.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.5,
+              9.2
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.0,
+              6.5,
+              7.8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.5,
+              8.5,
+              9.2
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.5,
+              4.5,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE16": {
+        "self_confidence": 0.52,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5,
+              6,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5,
+              6,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6,
+              7,
+              9
+            ]
+          }
+        ]
+      },
+      "VE11": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "VE07": {
+        "self_confidence": 0.43,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8,
+              8.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "VE01": {
+        "self_confidence": 0.62,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              4,
+              6,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.5,
+              7.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8.5,
+              10
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              6,
+              7,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              8,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              6,
+              8,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.5,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.5,
+              5.5,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              7.5,
+              9
+            ]
+          }
+        ]
+      },
+      "VE09": {
+        "self_confidence": 0.46,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.5,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              6.0,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              8.0,
+              9.0,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.0,
+              3.5,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              5.5,
+              7.5,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE12": {
+        "self_confidence": 0.46,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "VE18": {
+        "self_confidence": 0.52,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3.0,
+              4.0,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              5.0,
+              6.0,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE13": {
+        "self_confidence": 0.52,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3.0,
+              4.0,
+              5.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8.0,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              6.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7.0,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              5.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.5,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.0,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE19": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3,
+              4.5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              7,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8.5,
+              9.2
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              6,
+              7.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.5,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8.5,
+              9.5
+            ]
+          }
+        ]
+      },
+      "VE05": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3.0,
+              4.5,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              7.5,
+              8.8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.5,
+              9.2
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.8,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.8,
+              6.8,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              2.0,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              5.5,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.0,
+              4.5,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE06": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              4,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2,
+              3.5,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "VE04": {
+        "self_confidence": 0.46,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.5,
+              4.5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8,
+              8.5
+            ]
+          }
+        ]
+      },
+      "VE10": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3.0,
+              4.5,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.0,
+              4.0,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.5,
+              9.5
+            ]
+          }
+        ]
+      },
+      "VE02": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4.0,
+              5.5,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE08": {
+        "self_confidence": 0.46,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.5,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              8,
+              9.5
+            ]
+          }
+        ]
+      },
+      "VE20": {
+        "self_confidence": 0.62,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.0,
+              3.0,
+              4.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              5.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4.5,
+              5.5,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.5,
+              4.5,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          }
+        ]
+      },
+      "VE03": {
+        "self_confidence": 0.42,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.8,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.8,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.5,
+              3.5,
+              5.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              2.5,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.0,
+              3.5,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.0,
+              7.5,
+              9.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "VE14": {
+        "self_confidence": 0.52,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.0,
+              3.0,
+              4.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              5.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.0,
+              6.0,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3.0,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.0,
+              4.0,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          }
+        ]
+      },
+      "VE17": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7.5,
+              8.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7.5,
+              8.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3.5,
+              4.0,
+              5.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7.5,
+              8.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7.5,
+              8.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          }
+        ]
+      },
+      "VE15": {
+        "self_confidence": 0.62,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.0,
+              3.0,
+              4.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.5,
+              9.2
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.0,
+              6.5,
+              7.8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.5,
+              8.5,
+              9.2
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.5,
+              4.5,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE16": {
+        "self_confidence": 0.52,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5,
+              6,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5,
+              6,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6,
+              7,
+              9
+            ]
+          }
+        ]
+      },
+      "VE11": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "VE07": {
+        "self_confidence": 0.43,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8,
+              8.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "VE01": {
+        "self_confidence": 0.62,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              4,
+              6,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.5,
+              7.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8.5,
+              10
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              6,
+              7,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              8,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              6,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.5,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.5,
+              5.5,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              7.5,
+              9
+            ]
+          }
+        ]
+      },
+      "VE09": {
+        "self_confidence": 0.46,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.5,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              5.5,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              8.0,
+              9.0,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.0,
+              3.5,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              5.5,
+              7.5,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE12": {
+        "self_confidence": 0.46,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "VE18": {
+        "self_confidence": 0.52,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3.0,
+              4.0,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              5.0,
+              6.0,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE13": {
+        "self_confidence": 0.52,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3.0,
+              4.0,
+              5.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8.0,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              6.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7.0,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              5.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.5,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.0,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE19": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3,
+              4.5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              7,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8.5,
+              9.2
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              6,
+              7.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.5,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8.5,
+              9.5
+            ]
+          }
+        ]
+      },
+      "VE05": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3.0,
+              4.5,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              7.5,
+              8.8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.5,
+              9.2
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.8,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.8,
+              6.8,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              2.0,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              5.5,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.0,
+              4.5,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE06": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              4,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              1.5,
+              3,
+              4.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "VE04": {
+        "self_confidence": 0.46,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.5,
+              4.5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8,
+              8.5
+            ]
+          }
+        ]
+      },
+      "VE10": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3.0,
+              4.5,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.0,
+              4.0,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.5,
+              9.5
+            ]
+          }
+        ]
+      },
+      "VE02": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4.0,
+              5.5,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE08": {
+        "self_confidence": 0.46,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.5,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              8,
+              9.5
+            ]
+          }
+        ]
+      },
+      "VE20": {
+        "self_confidence": 0.62,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.0,
+              3.0,
+              4.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              5.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4.5,
+              5.5,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.5,
+              4.5,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          }
+        ]
+      },
+      "VE03": {
+        "self_confidence": 0.42,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.8,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.8,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.5,
+              3.5,
+              5.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              2.5,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.0,
+              3.5,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.0,
+              7.5,
+              9.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "VE14": {
+        "self_confidence": 0.52,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.0,
+              3.0,
+              4.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              5.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.0,
+              6.0,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.0,
+              4.0,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          }
+        ]
+      },
+      "VE17": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7.5,
+              8.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7.5,
+              8.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3.5,
+              4.0,
+              5.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7.5,
+              8.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7.5,
+              8.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          }
+        ]
+      },
+      "VE15": {
+        "self_confidence": 0.62,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.0,
+              3.0,
+              4.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.5,
+              9.2
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.0,
+              6.5,
+              7.8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.5,
+              8.5,
+              9.2
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.5,
+              4.5,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE16": {
+        "self_confidence": 0.52,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5,
+              6,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5,
+              6,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6,
+              7,
+              9
+            ]
+          }
+        ]
+      },
+      "VE11": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "VE07": {
+        "self_confidence": 0.43,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8,
+              8.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "VE01": {
+        "self_confidence": 0.62,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              4,
+              6,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.5,
+              7.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8.5,
+              10
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              6,
+              7,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              8,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              6,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.5,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.5,
+              5.5,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              7.5,
+              9
+            ]
+          }
+        ]
+      },
+      "VE09": {
+        "self_confidence": 0.46,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.5,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              5.5,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              8.0,
+              9.0,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.0,
+              3.5,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              5.5,
+              7.5,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE12": {
+        "self_confidence": 0.46,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "VE18": {
+        "self_confidence": 0.52,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3.0,
+              4.0,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              5.0,
+              6.0,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE13": {
+        "self_confidence": 0.52,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3.0,
+              4.0,
+              5.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8.0,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              6.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7.0,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              5.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.5,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.0,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE19": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3,
+              4.5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              7,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8.5,
+              9.2
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              6,
+              7.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.5,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8.5,
+              9.5
+            ]
+          }
+        ]
+      },
+      "VE05": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              3.0,
+              4.5,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              7.5,
+              8.8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.5,
+              9.2
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.8,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.8,
+              6.8,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              2.0,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              5.5,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.0,
+              4.5,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE06": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              4,
+              5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              8,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              1.5,
+              3,
+              4.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "VE04": {
+        "self_confidence": 0.46,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.5,
+              8,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.5,
+              4.5,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7,
+              8,
+              8.5
+            ]
+          }
+        ]
+      },
+      "VE10": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3.0,
+              4.5,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.0,
+              4.0,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.5,
+              9.5
+            ]
+          }
+        ]
+      },
+      "VE02": {
+        "self_confidence": 0.56,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.5,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4.0,
+              5.5,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              4.0,
+              5.0,
+              6.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "VE08": {
+        "self_confidence": 0.46,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6,
+              7.5,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              7,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6,
+              6.5,
+              8
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              3,
+              5,
+              7
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7,
+              8.5,
+              9.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.5,
+              4,
+              6
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              8,
+              9.5
+            ]
+          }
+        ]
+      },
+      "VE20": {
+        "self_confidence": 0.62,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.0,
+              3.0,
+              4.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              5.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              6.0,
+              6.5,
+              7.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              4.5,
+              5.5,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              3.5,
+              4.5,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          }
+        ]
+      },
+      "VE03": {
+        "self_confidence": 0.42,
+        "ratings": [
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC01",
+            "tfn": [
+              6.8,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC01",
+            "tfn": [
+              6.8,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC02",
+            "tfn": [
+              2.5,
+              3.5,
+              5.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC02",
+            "tfn": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC04",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC06",
+            "tfn": [
+              5.0,
+              6.0,
+              7.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC07",
+            "tfn": [
+              7.0,
+              8.0,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC07",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC09",
+            "tfn": [
+              6.5,
+              7.5,
+              8.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC09",
+            "tfn": [
+              5.5,
+              6.5,
+              8.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC10",
+            "tfn": [
+              2.5,
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC10",
+            "tfn": [
+              6.5,
+              7.5,
+              9.0
+            ]
+          },
+          {
+            "alternative": "SPX_A1",
+            "criterion": "SC11",
+            "tfn": [
+              2.0,
+              3.5,
+              5.5
+            ]
+          },
+          {
+            "alternative": "SPX_A2",
+            "criterion": "SC11",
+            "tfn": [
+              6.0,
+              7.5,
+              9.0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

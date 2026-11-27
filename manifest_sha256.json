@@ -1,0 +1,21 @@
+{
+  "files": {
+    ".gitignore": "2bfc982e7e04f0a2708ea26c62ba91cb8548fe03f532b5e689e9150c76ae072d",
+    "PROVENANCE.md": "8066cf6fd448ffaa30b0e5177488a332a74dd729cd95f926af1b18dc7fb7b44d",
+    "README.md": "2cc8dbbbaebbd5160f7cafb4cb207d88739364ccc77cd5eb75a8edb597b7eb0e",
+    "algorithms/central_rules.py": "9e261c57f123e775979058e27e0335efc8f86224606dd576c690fd23ae11d247",
+    "algorithms/numeric_metrics.py": "c8d46e12e3884270adf2b80d0ef7561c5cc9445f0be50b6ad8ffe3e171fe9ad1",
+    "algorithms/run_mechanisms.py": "868971d9e2bac304da79b424030089f5657e0c6e42f6480609dde1eff1599418",
+    "data/assessor_scores.json": "477e49a5427257fa5c08c110bbc8d8ace399ec7bd22800787d69783af898c6f2",
+    "data/configuration.json": "90595ffac63f0469abd371b4268b29ceb063fc4746ca1d68aabcf97019cc1180",
+    "data/criterion_labels.json": "8639f41e92a428a32d995b15545c6e38df2366f72e1babc21bbfc49b58faf8cd",
+    "data/event_ledger.csv": "d63d5a26eebc6b91009e14f1f9460bfd7303264bc365b191f915e918268dd910",
+    "data/panels.json": "79891b5ef7706474e1b60fe9a8086a23b82d726b8789867d0fc6ae26f110a1e8",
+    "data/reviewed_eqr.json": "e6a30ee0cf27936160b76c62cad2b6ae0dbb0357932fd1e1ddbaf02389aa4a39",
+    "expected/rankings.csv": "218d0a977c3ff4d5e1e87f5e6956d293d12abcd5ca34214cab39a301fe327ae7",
+    "expected/table_11.csv": "c1459b353a1618986dd25e8d285e309410faa295655f7c4346b403140766ba7b",
+    "expected/table_12.csv": "a3aa66b6196f54617c7ae6a8c95afc1bb1e4cd1319dcff17a89b2f65ac3a98cb",
+    "reproduce.py": "5c55f5b6af349b2c13e267fc0eb9edb796144be6fe32bef69825aefb9f92b5ec",
+    "requirements.txt": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+  }
+}
